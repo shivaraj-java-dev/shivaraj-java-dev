@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Shivaraj
 
-<!--
-**shivaraj-java-dev/shivaraj-java-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Java Developer with 3+ years of experience  
+🚀 Backend Engineer | Spring Boot | Microservices | REST API's
+📍 India
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+- Java Developer with hands-on experience in **Java, Spring Boot, REST APIs**
+- Strong understanding of **OOP, Collections, Multithreading**
+- Experience with **Microservices, JPA/Hibernate**
+- Preparing for **Java & Backend interviews**
+
+---
+
+## Tech Stack
+- **Languages:** Java
+- **Backend:** Spring Boot, Spring MVC, Hibernate, JPA
+- **Database:** MySQL
+- **Tools:** Git, Maven, IntelliJ IDEA
+- **Concepts:** Multithreading, Collections, OOPS, Design Patterns
+
+
+## Connect With Me
+- Email: *(shivarajatmk@gmail.com)*
+
+---
+
+*Always learning. Always building.*
